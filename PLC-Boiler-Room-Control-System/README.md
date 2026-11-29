@@ -36,6 +36,10 @@ See the [Functional System Architecture](diagrams/system-architecture.md) for an
 
 - [Critical Fault Handling — Anonymized Logic Overview](logic/critical-fault-handling.md) – overview of fault detection, timed evaluation and critical/non-critical fault handling.
 
+- [SMS Alarm Notification and Communication](communication/sms-alarm-notification.md) – GSM modem diagnostics, automatic alarm notifications and SMS request/response handling.
+  
+- [Operational Data Archiving](data-management/operational-data-archiving.md) – periodic archiving of filtered temperature values and associated time information.
+
 This repository contains an anonymized technical case study describing the project and my responsibilities.
 
 Original company source files, proprietary documentation and confidential information are not included.
