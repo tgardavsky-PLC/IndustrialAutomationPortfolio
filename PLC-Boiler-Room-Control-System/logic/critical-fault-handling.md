@@ -81,11 +81,3 @@ This is an anonymized portfolio explanation based on selected project evidence. 
 
 
 
-3. Uložení
-Commit message:
-
-Add anonymized critical fault handling overview
-
-Až bude soubor uložený, pošli screenshot. Potom ho propojíme s hlavním README.
-
-Důležitá věc: schéma je záměrně funkční rekonstrukce, nikoli tvrzení, že známe přesné pořadí a klasifikaci všech větví původního programu. Tím zachováme technickou důvěryhodnost portfolia.
