@@ -32,6 +32,8 @@ The control system was completed. Commissioning was carried out by a colleague.
 
 ## Project Documentation
 
+See the [Functional System Architecture](diagrams/system-architecture.md) for an anonymized overview of the control system, its main functional areas and the available technical evidence.
+
 This repository contains an anonymized technical case study describing the project and my responsibilities.
 
 Original company source files, proprietary documentation and confidential information are not included.
